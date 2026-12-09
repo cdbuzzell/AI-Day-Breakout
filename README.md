@@ -197,7 +197,42 @@ Recommended follow-up prompts:
 
 > Create a checklist the coordinator can use before distributing the briefing.
 
-# Exercise 4 - Safety challenge - audit an AI-generated draft
+# Exercise 4 - Choose your own adventure
+
+## Option 1: Patient Feedback
+
+TODO: File to reference in your prompts for the following exercises: [Luke's link/01_Patient_Feedback.xslx]
+
+Suggested exercises:
+
+1. Analyze this feedback. Then compare the result with a structured prompt.
+2. Identify five themes, separate positive and negative findings, and quantify each.
+3. Draft a 150-word clinic-director brief.
+4. Ask what conclusions cannot be supported by the dataset.
+
+## Option 2: Employee Engagement Survey
+
+TODO: File to reference in your prompts for the following exercises: [Luke's link/02_Employee_Engagement_Survey.xslx]
+
+Suggested exercises:
+
+1. Start with: Analyze this feedback. Then compare the result with a structured prompt.
+2. Identify five themes, separate positive and negative findings, and quantify each.
+3. Draft a 150-word clinic-director brief.
+4. Ask what conclusions cannot be supported by the dataset.
+
+## Option 3: Clinic Operations
+
+TODO: File to reference in your prompts for the following exercises: [Luke's link/03_Clinic_Operations.xslx]
+
+Suggested exercises:
+
+1. Find average wait time by clinic and visit type.
+2. Identify the highest no-show rate.
+3. Ask whether patient mix explains apparent performance differences.
+4. Create a 60-second operations briefing with verification notes.
+
+# BONUS - Safety challenge - audit an AI-generated draft
 
 Prompt to run:
 
