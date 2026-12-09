@@ -197,11 +197,11 @@ Recommended follow-up prompts:
 
 > Create a checklist the coordinator can use before distributing the briefing.
 
-# Exercise 4 - Choose your own adventure
+# Exercise 4 - Choose your own adventure with structured data
 
 ## Option 1: Patient Feedback
 
-TODO: File to reference in your prompts for the following exercises: [Luke's link/01_Patient_Feedback.xslx]
+File to reference in your prompts for the following exercises: https://centracare.sharepoint.com/sites/CentraCareAIHub/Shared%20Documents/AI%20Day%20Dec.%209%20Synthetic%20Data/01_Patient_Feedback_No_Facilitator_Notes.xlsx
 
 Suggested exercises:
 
@@ -212,7 +212,7 @@ Suggested exercises:
 
 ## Option 2: Employee Engagement Survey
 
-TODO: File to reference in your prompts for the following exercises: [Luke's link/02_Employee_Engagement_Survey.xslx]
+File to reference in the following prompts: https://centracare.sharepoint.com/sites/CentraCareAIHub/Shared%20Documents/AI%20Day%20Dec.%209%20Synthetic%20Data/02_Employee_Engagement_Survey_No_Facilitator_Notes.xlsx
 
 Suggested exercises:
 
@@ -223,7 +223,7 @@ Suggested exercises:
 
 ## Option 3: Clinic Operations
 
-TODO: File to reference in your prompts for the following exercises: [Luke's link/03_Clinic_Operations.xslx]
+File to reference in the following prompts: https://centracare.sharepoint.com/sites/CentraCareAIHub/Shared%20Documents/AI%20Day%20Dec.%209%20Synthetic%20Data/03_Clinic_Operations_No_Facilitator_Notes.xlsx
 
 Suggested exercises:
 
@@ -232,7 +232,7 @@ Suggested exercises:
 3. Ask whether patient mix explains apparent performance differences.
 4. Create a 60-second operations briefing with verification notes.
 
-# BONUS - Safety challenge - audit an AI-generated draft
+# BONUS - Safety challenge - Audit an AI-generated draft
 
 Prompt to run:
 
